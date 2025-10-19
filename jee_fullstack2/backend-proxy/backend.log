@@ -1,0 +1,34 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.proxy:backend-proxy >-----------------------
+[INFO] Building backend-proxy 1.0-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> jetty-maven-plugin:9.4.46.v20220331:run (default-cli) > test-compile @ backend-proxy >>>
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ backend-proxy ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ backend-proxy ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ backend-proxy ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /root/jee_fullstack2/backend-proxy/src/test/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:testCompile (default-testCompile) @ backend-proxy ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< jetty-maven-plugin:9.4.46.v20220331:run (default-cli) < test-compile @ backend-proxy <<<
+[INFO] 
+[INFO] 
+[INFO] --- jetty-maven-plugin:9.4.46.v20220331:run (default-cli) @ backend-proxy ---
+[INFO] Logging initialized @24155ms to org.eclipse.jetty.util.log.Slf4jLog
+[INFO] Skipping backend-proxy : packaging type [jar] is unsupported
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  13.841 s
+[INFO] Finished at: 2025-10-19T10:30:56Z
+[INFO] ------------------------------------------------------------------------

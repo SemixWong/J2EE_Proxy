@@ -1,0 +1,34 @@
+#!/bin/bash
+
+echo "Starting Network Proxy Service..."
+
+# 编译整个项目
+echo "Compiling the project..."
+mvn clean package
+
+# 启动前端服务器
+echo "Starting Frontend Server on port 8080..."
+cd frontend-server
+nohup mvn jetty:run > frontend.log 2>&1 &
+FRONTEND_PID=$!
+echo "Frontend Server started with PID: $FRONTEND_PID"
+cd ..
+
+# 启动后端代理服务器
+echo "Starting Backend Proxy Server on port 9090..."
+cd backend-proxy
+nohup mvn jetty:run > backend.log 2>&1 &
+BACKEND_PID=$!
+echo "Backend Proxy Server started with PID: $BACKEND_PID"
+cd ..
+
+echo "Both servers started successfully!"
+echo "Frontend Server: http://localhost:8080"
+echo "Backend Proxy Server: http://localhost:9090"
+echo "Press Ctrl+C to stop the servers"
+
+# 等待用户中断
+trap "echo 'Stopping servers...'; kill $FRONTEND_PID $BACKEND_PID; exit" INT
+while true; do
+    sleep 1
+done
